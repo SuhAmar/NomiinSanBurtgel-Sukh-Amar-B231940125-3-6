@@ -1,0 +1,233 @@
+namespace NomSan
+{
+    partial class FormNom
+    {
+        private System.ComponentModel.IContainer components = null;
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        private void InitializeComponent()
+        {
+            DataGridViewCellStyle headerStyle = new DataGridViewCellStyle();
+            DataGridViewCellStyle cellStyle = new DataGridViewCellStyle();
+            lblNer = new Label();
+            txtNer = new TextBox();
+            lblZohiolch = new Label();
+            txtZohiolch = new TextBox();
+            lblOn = new Label();
+            txtOn = new TextBox();
+            lblToo = new Label();
+            txtToo = new TextBox();
+            btnNemeh = new Button();
+            btnZasah = new Button();
+            btnUstgah = new Button();
+            btnTseverleh = new Button();
+            lblHaih = new Label();
+            txtHaih = new TextBox();
+            lblNiit = new Label();
+            dgvNom = new DataGridView();
+            ((System.ComponentModel.ISupportInitialize)dgvNom).BeginInit();
+            SuspendLayout();
+            lblNer.AutoSize = true;
+            lblNer.Font = new Font("Segoe UI", 11F);
+            lblNer.Location = new Point(20, 22);
+            lblNer.Name = "lblNer";
+            lblNer.TabIndex = 0;
+            lblNer.Text = "Номын нэр:";
+            txtNer.Font = new Font("Segoe UI", 11F);
+            txtNer.Location = new Point(140, 19);
+            txtNer.Name = "txtNer";
+            txtNer.Size = new Size(320, 32);
+            txtNer.TabIndex = 1;
+            lblZohiolch.AutoSize = true;
+            lblZohiolch.Font = new Font("Segoe UI", 11F);
+            lblZohiolch.Location = new Point(20, 65);
+            lblZohiolch.Name = "lblZohiolch";
+            lblZohiolch.TabIndex = 2;
+            lblZohiolch.Text = "Зохиолч:";
+            txtZohiolch.Font = new Font("Segoe UI", 11F);
+            txtZohiolch.Location = new Point(140, 62);
+            txtZohiolch.Name = "txtZohiolch";
+            txtZohiolch.Size = new Size(320, 32);
+            txtZohiolch.TabIndex = 3;
+            lblOn.AutoSize = true;
+            lblOn.Font = new Font("Segoe UI", 11F);
+            lblOn.Location = new Point(500, 22);
+            lblOn.Name = "lblOn";
+            lblOn.TabIndex = 4;
+            lblOn.Text = "Хэвлэсэн он:";
+            txtOn.Font = new Font("Segoe UI", 11F);
+            txtOn.Location = new Point(630, 19);
+            txtOn.Name = "txtOn";
+            txtOn.Size = new Size(120, 32);
+            txtOn.TabIndex = 5;
+            lblToo.AutoSize = true;
+            lblToo.Font = new Font("Segoe UI", 11F);
+            lblToo.Location = new Point(500, 65);
+            lblToo.Name = "lblToo";
+            lblToo.TabIndex = 6;
+            lblToo.Text = "Тоо ширхэг:";
+            txtToo.Font = new Font("Segoe UI", 11F);
+            txtToo.Location = new Point(630, 62);
+            txtToo.Name = "txtToo";
+            txtToo.Size = new Size(120, 32);
+            txtToo.TabIndex = 7;
+            btnNemeh.BackColor = Color.FromArgb(40, 167, 69);
+            btnNemeh.Cursor = Cursors.Hand;
+            btnNemeh.FlatAppearance.BorderSize = 0;
+            btnNemeh.FlatStyle = FlatStyle.Flat;
+            btnNemeh.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            btnNemeh.ForeColor = Color.White;
+            btnNemeh.Location = new Point(20, 115);
+            btnNemeh.Name = "btnNemeh";
+            btnNemeh.Size = new Size(130, 42);
+            btnNemeh.TabIndex = 8;
+            btnNemeh.Text = "Нэмэх";
+            btnNemeh.UseVisualStyleBackColor = false;
+            btnNemeh.Click += btnNemeh_Click;
+            btnZasah.BackColor = Color.FromArgb(0, 120, 215);
+            btnZasah.Cursor = Cursors.Hand;
+            btnZasah.FlatAppearance.BorderSize = 0;
+            btnZasah.FlatStyle = FlatStyle.Flat;
+            btnZasah.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            btnZasah.ForeColor = Color.White;
+            btnZasah.Location = new Point(165, 115);
+            btnZasah.Name = "btnZasah";
+            btnZasah.Size = new Size(130, 42);
+            btnZasah.TabIndex = 9;
+            btnZasah.Text = "Засах";
+            btnZasah.UseVisualStyleBackColor = false;
+            btnZasah.Click += btnZasah_Click;
+            btnUstgah.BackColor = Color.FromArgb(220, 53, 69);
+            btnUstgah.Cursor = Cursors.Hand;
+            btnUstgah.FlatAppearance.BorderSize = 0;
+            btnUstgah.FlatStyle = FlatStyle.Flat;
+            btnUstgah.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            btnUstgah.ForeColor = Color.White;
+            btnUstgah.Location = new Point(310, 115);
+            btnUstgah.Name = "btnUstgah";
+            btnUstgah.Size = new Size(130, 42);
+            btnUstgah.TabIndex = 10;
+            btnUstgah.Text = "Устгах";
+            btnUstgah.UseVisualStyleBackColor = false;
+            btnUstgah.Click += btnUstgah_Click;
+            btnTseverleh.BackColor = Color.FromArgb(108, 117, 125);
+            btnTseverleh.Cursor = Cursors.Hand;
+            btnTseverleh.FlatAppearance.BorderSize = 0;
+            btnTseverleh.FlatStyle = FlatStyle.Flat;
+            btnTseverleh.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            btnTseverleh.ForeColor = Color.White;
+            btnTseverleh.Location = new Point(455, 115);
+            btnTseverleh.Name = "btnTseverleh";
+            btnTseverleh.Size = new Size(130, 42);
+            btnTseverleh.TabIndex = 11;
+            btnTseverleh.Text = "Цэвэрлэх";
+            btnTseverleh.UseVisualStyleBackColor = false;
+            btnTseverleh.Click += btnTseverleh_Click;
+            lblHaih.AutoSize = true;
+            lblHaih.Font = new Font("Segoe UI", 11F);
+            lblHaih.Location = new Point(20, 185);
+            lblHaih.Name = "lblHaih";
+            lblHaih.TabIndex = 12;
+            lblHaih.Text = "Хайх:";
+            txtHaih.Font = new Font("Segoe UI", 11F);
+            txtHaih.Location = new Point(140, 182);
+            txtHaih.Name = "txtHaih";
+            txtHaih.PlaceholderText = "Номын нэр эсвэл зохиолч";
+            txtHaih.Size = new Size(320, 32);
+            txtHaih.TabIndex = 13;
+            txtHaih.TextChanged += txtHaih_TextChanged;
+            lblNiit.AutoSize = true;
+            lblNiit.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            lblNiit.ForeColor = Color.FromArgb(30, 60, 114);
+            lblNiit.Location = new Point(500, 185);
+            lblNiit.Name = "lblNiit";
+            lblNiit.TabIndex = 14;
+            lblNiit.Text = "Нийт: 0 ном";
+            dgvNom.AllowUserToAddRows = false;
+            dgvNom.AllowUserToDeleteRows = false;
+            dgvNom.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            dgvNom.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvNom.BackgroundColor = Color.White;
+            headerStyle.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            headerStyle.BackColor = Color.FromArgb(30, 60, 114);
+            headerStyle.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            headerStyle.ForeColor = Color.White;
+            headerStyle.SelectionBackColor = Color.FromArgb(30, 60, 114);
+            headerStyle.SelectionForeColor = Color.White;
+            dgvNom.ColumnHeadersDefaultCellStyle = headerStyle;
+            dgvNom.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            cellStyle.Font = new Font("Segoe UI", 10.5F);
+            cellStyle.SelectionBackColor = Color.FromArgb(205, 225, 250);
+            cellStyle.SelectionForeColor = Color.Black;
+            dgvNom.DefaultCellStyle = cellStyle;
+            dgvNom.EnableHeadersVisualStyles = false;
+            dgvNom.Location = new Point(20, 230);
+            dgvNom.MultiSelect = false;
+            dgvNom.Name = "dgvNom";
+            dgvNom.ReadOnly = true;
+            dgvNom.RowHeadersVisible = false;
+            dgvNom.RowTemplate.Height = 30;
+            dgvNom.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvNom.Size = new Size(840, 350);
+            dgvNom.TabIndex = 15;
+            dgvNom.CellClick += dgvNom_CellClick;
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.FromArgb(240, 245, 250);
+            ClientSize = new Size(880, 600);
+            Controls.Add(lblNer);
+            Controls.Add(txtNer);
+            Controls.Add(lblZohiolch);
+            Controls.Add(txtZohiolch);
+            Controls.Add(lblOn);
+            Controls.Add(txtOn);
+            Controls.Add(lblToo);
+            Controls.Add(txtToo);
+            Controls.Add(btnNemeh);
+            Controls.Add(btnZasah);
+            Controls.Add(btnUstgah);
+            Controls.Add(btnTseverleh);
+            Controls.Add(lblHaih);
+            Controls.Add(txtHaih);
+            Controls.Add(lblNiit);
+            Controls.Add(dgvNom);
+            MinimumSize = new Size(900, 600);
+            Name = "FormNom";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "Номын сангийн бүртгэл";
+            Load += FormNom_Load;
+            ((System.ComponentModel.ISupportInitialize)dgvNom).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
+        }
+
+        #endregion
+
+        private Label lblNer;
+        private TextBox txtNer;
+        private Label lblZohiolch;
+        private TextBox txtZohiolch;
+        private Label lblOn;
+        private TextBox txtOn;
+        private Label lblToo;
+        private TextBox txtToo;
+        private Button btnNemeh;
+        private Button btnZasah;
+        private Button btnUstgah;
+        private Button btnTseverleh;
+        private Label lblHaih;
+        private TextBox txtHaih;
+        private Label lblNiit;
+        private DataGridView dgvNom;
+    }
+}
